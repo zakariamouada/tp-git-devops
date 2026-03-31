@@ -6,3 +6,4 @@ Projet d'apprentissage Git pour le cours DevOps.
 - Fonction d'addition
 
 ## Auteur : zakariamouada
+# Correctif v2.0.1
